@@ -1,0 +1,15 @@
+{
+  "name": "floating-object-viewer-wasm",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "floating_object_viewer_wasm_bg.wasm",
+    "floating_object_viewer_wasm.js",
+    "floating_object_viewer_wasm.d.ts"
+  ],
+  "main": "floating_object_viewer_wasm.js",
+  "types": "floating_object_viewer_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
